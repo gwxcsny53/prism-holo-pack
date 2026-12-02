@@ -10,5 +10,4 @@ _raw-*
 
 # Local execution records, QA captures, exported videos, and workspace-only metadata
 runs/
-docs/
 project.yaml
